@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Cuban Barber</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1621605815971-fbc98d665033') center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.hero h1, .hero p, .hero a {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-top: 10px;
+  color: gold;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: gold;
+  color: black;
+  font-weight: bold;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: gold;
+  margin-bottom: 40px;
+}
+
+/* SERVICES */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #222;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 0 10px black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>The Cuban Barber</h1>
+  <p>Barbería premium • Fade perfecto • Estilo cubano</p>
+  <a class="btn" href="#contacto">Reservar cita</a>
+</div>
+
+<section>
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="card">Fade / Skin Fade</div>
+    <div class="card">Corte clásico</div>
+    <div class="card">Texturizado</div>
+    <div class="card">Barba profesional</div>
+    <div class="card">Limpieza facial</div>
+  </div>
+</section>
+
+<section>
+  <h2>Galería real</h2>
+  <div class="gallery">
+
+    <!-- 🔴 CAMBIA ESTAS IMÁGENES POR LAS TUYAS -->
+    <img src="img1.jpg" />
+    <img src="img2.jpg" />
+    <img src="img3.jpg" />
+    <img src="img4.jpg" />
+    <img src="img5.jpg" />
+    <img src="img6.jpg" />
+
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <div class="contact">
+    📍 The Cuban Barber<br>
+    📞 +1 (000) 000-0000<br>
+    📸 Instagram: @thecubanbarber<br>
+    ✉️ contacto@thecubanbarber.com<br><br>
+
+    <a class="btn" href="https://wa.me/10000000000" target="_blank">
+      Reservar por WhatsApp
+    </a>
+  </div>
+</section>
+
+<a class="whatsapp" href="https://wa.me/10000000000" target="_blank">
+  WhatsApp
+</a>
+
+</body>
+</html>
